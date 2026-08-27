@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  /* Casa DS 2.0 / Lais Brand — tokens do app (light, brand-800 como acento) */
+  --color-brand-primary: #49317a;      /* brand-800 */
+  --color-brand-primary-hover: #2e1f4d; /* brand-900 */
+  --color-brand-subtle-bg: #eae0fe;
+  --bg-surface: #fafafa;
+  --bg-elevated: #ffffff;
+  --border-default: #e5e5e5;
+  --border-strong: #c9c9c9;
+  --text-strong: #1a1a1a;
+  --text-medium: #505050;
+  --text-weak: #888888;
+  --status-danger: #c0392b;
+  --status-danger-bg: #fdecea;
+  --status-success: #1fb88a;
+  --status-success-bg: #e7f8f2;
+  --status-warning: #b8860b;
+  --status-warning-bg: #fff6e0;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --font-display: "Red Hat Display", sans-serif;
+  --font-text: "Red Hat Text", sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg-surface);
+  color: var(--text-strong);
+  font-family: var(--font-text);
+}
